@@ -1,0 +1,7 @@
+# Force trailing slashes for cleaner URLs (optional)
+# /services  /services/  301
+# /projects  /projects/  301
+
+# API routes are handled by the Worker (not Pages)
+# This ensures /api/* falls through to the Worker
+/api/*  /api/:splat  200

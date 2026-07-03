@@ -1,0 +1,33 @@
+name = "abstract-api"
+main = "src/index.ts"
+compatibility_date = "2026-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+# ─── Routes ─────────────────────────────────────────
+routes = [
+  { pattern = "abstractconstruction.co.uk/api/*", zone_id = "ZONE_ID_HERE" },
+  { pattern = "*.pages.dev/api/*", zone_id = "ZONE_ID_HERE" },
+]
+
+# ─── D1 Database ────────────────────────────────────
+[[d1_databases]]
+binding = "DB"
+database_name = "abstract-contact"
+database_id = "DATABASE_ID_HERE"
+
+# ─── R2 Bucket ──────────────────────────────────────
+[[r2_buckets]]
+binding = "STORAGE"
+bucket_name = "abstract-assets"
+
+# ─── Environment Variables ──────────────────────────
+[vars]
+ENVIRONMENT = "production"
+CONTACT_EMAIL_TO = "abstractconstructiongroupltd@gmail.com"
+CONTACT_EMAIL_FROM = "contact@abstractconstruction.co.uk"
+RESEND_API_KEY = ""
+CORS_ORIGIN = "https://abstractconstruction.co.uk"
+LOG_LEVEL = "info"
+SPAM_HONEYPOT_FIELD = "website_url"
+RATE_LIMIT_MAX = "5"
+RATE_LIMIT_WINDOW_MS = "60000"

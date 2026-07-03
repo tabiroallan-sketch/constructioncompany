@@ -1,0 +1,212 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: var(--z-sticky);
+  padding-block: var(--space-4);
+  transition: background var(--transition-base),
+              padding var(--transition-base),
+              backdrop-filter var(--transition-base);
+}
+
+.header--scrolled {
+  background-color: rgba(247, 245, 242, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding-block: var(--space-3);
+  box-shadow: 0 1px 0 var(--color-sand);
+}
+
+.header--dark {
+  background-color: rgba(26, 25, 23, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.header--dark .header__logo-text {
+  color: var(--color-white);
+}
+
+.header--dark .header__nav-link {
+  color: var(--color-concrete);
+}
+
+.header--dark .header__nav-link:hover {
+  color: var(--color-white);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.header__logo-icon {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__logo-icon svg {
+  width: 100%;
+  height: 100%;
+  color: var(--color-dark-olive);
+}
+
+.header--dark .header__logo-icon svg {
+  color: var(--color-white);
+}
+
+.header__logo-text {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.02em;
+  color: var(--color-charcoal);
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.header__nav-link {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-graphite);
+  transition: color var(--transition-fast);
+  position: relative;
+}
+
+.header__nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-dark-olive);
+  transition: width var(--transition-fast);
+}
+
+.header__nav-link--active {
+  color: var(--color-dark-olive);
+}
+
+.header--dark .header__nav-link--active {
+  color: var(--color-white);
+}
+
+.header__nav-link--active::after {
+  width: 100% !important;
+}
+
+.header__nav-link:hover::after {
+  width: 100%;
+}
+
+.header--dark .header__nav-link::after {
+  background-color: var(--color-white);
+}
+
+.header__cta {
+  display: none;
+}
+
+.header__menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-2);
+  color: var(--color-charcoal);
+}
+
+.header--dark .header__menu-toggle {
+  color: var(--color-white);
+}
+
+.header__menu-toggle svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .header__cta {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 1023px) {
+  .header__nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--color-black);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-10);
+    transition: right var(--transition-base);
+    z-index: var(--z-overlay);
+  }
+
+  .header__nav--open {
+    right: 0;
+  }
+
+  .header__nav-list {
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .header__nav-link {
+    font-size: var(--text-2xl);
+    color: var(--color-white);
+  }
+
+  .header__nav-link::after {
+    background-color: var(--color-white);
+  }
+
+  .header__menu-toggle {
+    display: block;
+    z-index: calc(var(--z-overlay) + 1);
+  }
+
+  .header__nav-close {
+    position: absolute;
+    top: var(--space-6);
+    right: var(--space-6);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-white);
+    padding: var(--space-2);
+  }
+
+  .header__nav-close svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}

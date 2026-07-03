@@ -1,0 +1,101 @@
+.services {
+  background-color: var(--color-warm-beige);
+  position: relative;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.services__card {
+  padding: var(--space-8) var(--space-6);
+  border: 1px solid var(--color-sand);
+  border-top: 3px solid var(--color-dark-olive);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-white);
+  transition: border-color var(--transition-fast),
+              transform var(--transition-fast),
+              box-shadow var(--transition-slow);
+  position: relative;
+  overflow: hidden;
+}
+
+.services__card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 0%, rgba(74, 80, 67, 0.02) 100%);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  pointer-events: none;
+}
+
+.services__card:hover::before {
+  opacity: 1;
+}
+
+.services__card:hover {
+  border-color: var(--color-steel-blue);
+  border-top-color: var(--color-steel-blue);
+  transform: translateY(-6px);
+  box-shadow: var(--elevation-3);
+}
+
+.services__card-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: var(--space-4);
+  color: var(--color-dark-olive);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.services__card:hover .services__card-icon {
+  color: var(--color-steel-blue);
+  transform: scale(1.1);
+}
+
+.services__card-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--color-charcoal);
+  margin-bottom: var(--space-3);
+}
+
+.services__card-text {
+  font-size: var(--text-sm);
+  color: var(--color-graphite);
+  line-height: 1.7;
+  margin-bottom: var(--space-4);
+}
+
+.services__card-link {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-dark-olive);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  transition: color var(--transition-fast), gap var(--transition-fast);
+}
+
+.services__card:hover .services__card-link {
+  color: var(--color-steel-blue);
+  gap: var(--space-2);
+}
+
+@media (max-width: 1024px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}

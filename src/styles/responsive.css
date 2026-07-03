@@ -1,0 +1,648 @@
+/* ========================================
+   RESPONSIVE — Cross-Page Enhancements
+   Fills gaps across all modules for
+   small phones, tablets, and desktops.
+   ======================================== */
+
+/* ========================================
+   VERY SMALL SCREENS — <360px
+   ======================================== */
+@media (max-width: 360px) {
+  .container {
+    padding-inline: var(--space-3);
+  }
+
+  .hero__title {
+    font-size: 2.25rem;
+  }
+
+  .section__description {
+    font-size: var(--text-base);
+  }
+}
+
+/* ========================================
+   SMALL PHONES — <480px
+   ======================================== */
+@media (max-width: 480px) {
+  /* ── Container ── */
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  /* ── Header / Nav ── */
+  .header__nav-link {
+    font-size: var(--text-xl);
+  }
+
+  .header__nav {
+    gap: var(--space-8);
+  }
+
+  .header__cta {
+    display: none !important;
+  }
+
+  /* ── Hero ── */
+  .hero__content {
+    padding-block: var(--space-12);
+  }
+
+  .hero__title {
+    max-width: 100%;
+  }
+
+  .hero__subtitle {
+    max-width: 100%;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* ── Section ── */
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .section__title {
+    font-size: var(--text-2xl);
+  }
+
+  .section__description {
+    max-width: 100%;
+    font-size: var(--text-sm);
+  }
+
+  .section__label {
+    font-size: var(--text-xs);
+  }
+
+  /* ── Cards ── */
+  .card__body {
+    padding: var(--space-4);
+  }
+
+  .card__header {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .card__footer {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  /* ── Buttons ── */
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .btn--xl {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-base);
+  }
+
+  .btn--lg {
+    padding: var(--space-2_5) var(--space-5);
+    font-size: var(--text-sm);
+  }
+
+  .btn-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-group .btn {
+    border-radius: 0;
+  }
+
+  .btn-group .btn:first-child {
+    border-radius: var(--radius-base) var(--radius-base) 0 0;
+  }
+
+  .btn-group .btn:last-child {
+    border-radius: 0 0 var(--radius-base) var(--radius-base);
+  }
+
+  .btn-group .btn + .btn {
+    border-left: none;
+    border-top: var(--border-xs) solid rgba(0, 0, 0, 0.1);
+  }
+
+  /* ── Forms ── */
+  .contact-form__submit,
+  .contact__form-submit {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .contact-form__submit .btn,
+  .contact__form-submit .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .input-group .input:first-child {
+    border-radius: var(--radius-base) var(--radius-base) 0 0;
+  }
+
+  .input-group .input:last-child {
+    border-radius: 0 0 var(--radius-base) var(--radius-base);
+  }
+
+  .input-group__addon:first-child {
+    border-radius: var(--radius-base) var(--radius-base) 0 0;
+    border-right: var(--border-xs) solid var(--border-light);
+    border-bottom: none;
+  }
+
+  .input-group__addon:last-child {
+    border-radius: 0 0 var(--radius-base) var(--radius-base);
+    border-left: var(--border-xs) solid var(--border-light);
+    border-top: none;
+  }
+
+  /* ── Tags ── */
+  .tag {
+    white-space: normal;
+    text-align: center;
+  }
+
+  /* ── Services Page ── */
+  .service-card__inner {
+    padding: var(--space-5);
+  }
+
+  .service-card__icon-wrap {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .service-card__icon {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  /* ── Projects Page ── */
+  .projects-filter {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start;
+    margin-inline: calc(-1 * var(--space-4));
+    padding-inline: var(--space-4);
+  }
+
+  .projects-filter__inner {
+    flex-wrap: nowrap;
+    border-radius: var(--radius-base);
+  }
+
+  .project-card__body {
+    padding: var(--space-4);
+  }
+
+  .project-card__title {
+    font-size: var(--text-lg);
+  }
+
+  .project-detail__hero {
+    height: 40vh;
+    min-height: 240px;
+  }
+
+  .project-detail__close {
+    top: var(--space-3);
+    right: var(--space-3);
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .project-detail__body {
+    padding-block: var(--space-8);
+  }
+
+  .project-detail__gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2);
+  }
+
+  /* ── Contact Page ── */
+  .contact-info__card {
+    padding: var(--space-5);
+  }
+
+  .contact-faq__question {
+    padding: var(--space-4);
+    font-size: var(--text-sm);
+  }
+
+  .contact-faq__answer {
+    padding: 0 var(--space-4);
+  }
+
+  .contact-faq__item--open .contact-faq__answer {
+    padding-bottom: var(--space-4);
+  }
+
+  .contact-form__grid {
+    gap: var(--space-6);
+  }
+
+  /* ── About Page ── */
+  .about-story__stat {
+    padding: var(--space-3);
+  }
+
+  .about-story__stat-value {
+    font-size: var(--text-xl);
+  }
+
+  .about-story__badge {
+    top: var(--space-3);
+    right: var(--space-3);
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .about-mvv__card {
+    padding: var(--space-6);
+  }
+
+  .about-mvv__card-title {
+    font-size: var(--text-lg);
+  }
+
+  .about-leadership__card-image {
+    min-height: 140px;
+  }
+
+  .about-leadership__card-body {
+    padding: var(--space-4);
+  }
+
+  .about-achievements__item {
+    padding: var(--space-5);
+  }
+
+  .about-timeline__item {
+    padding-left: var(--space-6);
+    padding-bottom: var(--space-6);
+  }
+
+  /* ── Services (Home) ── */
+  .services__card {
+    padding: var(--space-6) var(--space-5);
+  }
+
+  .services__card-title {
+    font-size: var(--text-base);
+  }
+
+  /* ── Projects (Home) ── */
+  .projects__card-info {
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .projects__card-title {
+    font-size: var(--text-lg);
+  }
+
+  /* ── Process ── */
+  .process__step {
+    padding-top: var(--space-8);
+  }
+
+  .process__step-number {
+    font-size: var(--text-5xl);
+  }
+
+  .process__step-title {
+    font-size: var(--text-lg);
+  }
+
+  /* ── Why Choose ── */
+  .why-choose__item {
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+
+  .why-choose__item-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  /* ── Testimonials ── */
+  .testimonials__card {
+    padding: var(--space-6) var(--space-5);
+  }
+
+  /* ── Stats ── */
+  .stats__item {
+    padding: var(--space-8) var(--space-3);
+  }
+
+  /* ── Partners ── */
+  .partners__item {
+    padding: var(--space-5) var(--space-3);
+    aspect-ratio: 4 / 3;
+  }
+
+  .partners__logo-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  /* ── CTA ── */
+  .cta__inner {
+    padding-block: var(--space-12);
+  }
+
+  .cta__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cta__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* ── Contact (Home) ── */
+  .contact__detail {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  /* ── About (Home) ── */
+  .about__value {
+    padding: var(--space-3);
+  }
+
+  /* ── Map ── */
+  .map-section__container {
+    height: 14rem;
+  }
+
+  .map-section__info-text {
+    font-size: var(--text-xs);
+  }
+
+  /* ── Decorative ── */
+  .corner-bracket {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .corner-bracket--tl {
+    top: var(--space-2);
+    left: var(--space-2);
+  }
+
+  .corner-bracket--tr {
+    top: var(--space-2);
+    right: var(--space-2);
+  }
+
+  .corner-bracket--bl {
+    bottom: var(--space-2);
+    left: var(--space-2);
+  }
+
+  .corner-bracket--br {
+    bottom: var(--space-2);
+    right: var(--space-2);
+  }
+
+  .gradient-blob {
+    filter: blur(40px);
+    opacity: 0.15;
+  }
+
+  /* ── Lightbox ── */
+  .lightbox__slide {
+    width: 96%;
+  }
+
+  .lightbox__prev,
+  .lightbox__next {
+    width: 2.25rem;
+    height: 2.25rem;
+    bottom: 4.5rem;
+  }
+
+  .lightbox__thumbs {
+    gap: var(--space-1);
+    padding: var(--space-1_5);
+  }
+
+  .lightbox__thumb {
+    width: 1.75rem;
+    height: 1.25rem;
+  }
+
+  .lightbox__counter {
+    font-size: var(--text-xs);
+  }
+
+  .image-compare {
+    aspect-ratio: 4 / 3;
+  }
+
+  .image-compare__handle-circle {
+    width: 2rem;
+    height: 2rem;
+  }
+}
+
+/* ========================================
+   SMALL TABLETS — 481px – 640px
+   ======================================== */
+@media (min-width: 481px) and (max-width: 640px) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  .section {
+    padding-block: var(--space-14);
+  }
+
+  .hero__actions {
+    flex-direction: row;
+  }
+
+  .cta__actions {
+    flex-direction: row;
+  }
+
+  .contact-form__submit,
+  .contact__form-submit {
+    align-self: flex-start;
+  }
+
+  .contact-form__submit .btn,
+  .contact__form-submit .btn {
+    width: auto;
+  }
+}
+
+/* ========================================
+   TABLETS — 641px – 768px
+   No additional overrides needed — the
+   existing 768px breakpoints cover this
+   range adequately.
+   ======================================== */
+
+/* ========================================
+   TABLET LANDSCAPE / SMALL DESKTOP —
+   769px – 1024px
+   ======================================== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero__actions {
+    flex-wrap: wrap;
+  }
+
+  .projects-grid__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-stats__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ========================================
+   LARGE DESKTOP — >1536px
+   ======================================== */
+@media (min-width: 1536px) {
+  .container {
+    padding-inline: var(--space-8);
+  }
+
+  .hero__content {
+    padding-block: var(--space-40);
+  }
+
+  .section {
+    padding-block: var(--space-28);
+  }
+
+  .services__grid {
+    gap: var(--space-6);
+  }
+
+  .testimonials__grid {
+    gap: var(--space-8);
+  }
+}
+
+/* ========================================
+   TOUCH DEVICES — Improve tap targets
+   ======================================== */
+@media (pointer: coarse) {
+  .btn,
+  .header__nav-link,
+  .footer__link,
+  .footer__legal-link,
+  .project-card,
+  .service-card,
+  .contact-info__card,
+  .partners__item,
+  .gallery-item,
+  .about-leadership__card {
+    cursor: default;
+  }
+
+  .projects-filter__btn {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .contact-faq__question {
+    min-height: 44px;
+  }
+}
+
+/* ========================================
+   PRINT — Clean up for printing
+   ======================================== */
+@media print {
+  .header,
+  .footer,
+  .whatsapp-float,
+  .project-detail-overlay,
+  .lightbox,
+  .noise-overlay,
+  .hero__canvas,
+  .hero__noise,
+  .hero__scanline,
+  .hero__scroll-indicator,
+  .services-canvas,
+  .projects-canvas,
+  .contact-canvas,
+  .about-canvas {
+    display: none !important;
+  }
+
+  .hero {
+    min-height: auto;
+    background: var(--color-white) !important;
+    color: var(--color-charcoal);
+  }
+
+  .hero__title,
+  .hero__title strong,
+  .hero__subtitle {
+    color: var(--color-charcoal) !important;
+    -webkit-text-fill-color: var(--color-charcoal) !important;
+    background: none !important;
+  }
+
+  .hero__label {
+    border-color: var(--border-light);
+    color: var(--color-graphite);
+    backdrop-filter: none;
+  }
+
+  .hero__overlay {
+    display: none;
+  }
+
+  .section {
+    page-break-inside: avoid;
+    padding-block: var(--space-12);
+  }
+
+  .card {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid var(--border-light);
+  }
+
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  .gradient-blob,
+  .grid-pattern,
+  .grid-pattern--light {
+    display: none;
+  }
+}

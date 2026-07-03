@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1A1917"/>
+  <rect x="60" y="60" width="120" height="120" rx="8" fill="#4A5043" opacity="0.5"/>
+  <rect x="200" y="60" width="120" height="510" rx="8" fill="#E8E0D4" opacity="0.15"/>
+  <rect x="60" y="220" width="120" height="120" rx="8" fill="#5B6E7A" opacity="0.35"/>
+  <text x="380" y="280" font-family="system-ui, sans-serif" font-size="72" font-weight="700" fill="#E8E0D4" letter-spacing="4">ABSTRACT</text>
+  <text x="380" y="360" font-family="system-ui, sans-serif" font-size="36" font-weight="400" fill="#8C9A9F">CONSTRUCTION LTD</text>
+  <text x="380" y="420" font-family="system-ui, sans-serif" font-size="24" font-weight="300" fill="#5B6E7A">Premium Construction &amp; Development</text>
+  <text x="380" y="460" font-family="system-ui, sans-serif" font-size="18" fill="#4A5043">Since 2001 — London</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "name": "abstract-construction",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:pages": "npx wrangler pages deploy dist",
+    "deploy:worker": "cd workers/api && npm run deploy",
+    "deploy": "npm run build && npm run deploy:pages",
+    "worker:dev": "cd workers/api && npm run dev",
+    "worker:db:migrate": "cd workers/api && npm run db:migrate",
+    "worker:db:preview": "cd workers/api && npm run db:preview"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "lenis": "^1.2.3",
+    "lucide": "^0.510.0",
+    "three": "^0.185.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

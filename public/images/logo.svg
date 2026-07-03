@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <rect x="4" y="10" width="24" height="24" rx="2" fill="#4A5043" opacity="0.6"/>
+  <rect x="32" y="10" width="24" height="44" rx="2" fill="#E8E0D4" opacity="0.8"/>
+  <rect x="4" y="38" width="24" height="16" rx="2" fill="#5B6E7A" opacity="0.4"/>
+  <text x="68" y="38" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1A1917" letter-spacing="3">ABSTRACT</text>
+</svg>

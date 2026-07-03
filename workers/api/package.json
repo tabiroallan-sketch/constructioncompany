@@ -1,0 +1,23 @@
+{
+  "name": "abstract-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create abstract-contact",
+    "db:migrate": "wrangler d1 execute abstract-contact --file=./schema.sql",
+    "db:preview": "wrangler d1 execute abstract-contact --local --file=./schema.sql",
+    "types": "wrangler types"
+  },
+  "dependencies": {
+    "hono": "^4.7.6",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250401.0",
+    "wrangler": "^4.14.0",
+    "typescript": "^5.8.3"
+  }
+}
