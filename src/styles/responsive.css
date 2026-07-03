@@ -562,6 +562,14 @@
     cursor: default;
   }
 
+  .header__menu-toggle {
+    min-height: 44px;
+  }
+
+  .header__nav-close {
+    min-height: 44px;
+  }
+
   .projects-filter__btn {
     min-height: 44px;
     display: flex;

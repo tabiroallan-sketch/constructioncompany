@@ -10,10 +10,12 @@ export default function initHeader() {
 
   if (!header) return;
 
-  createIcons({
-    icons: { Menu, X, ChevronRight },
-    attrs: { 'aria-hidden': 'true' },
-  });
+  try {
+    createIcons({
+      icons: { Menu, X, ChevronRight },
+      attrs: { 'aria-hidden': 'true' },
+    });
+  } catch (_) {}
 
   let lastScroll = 0;
 

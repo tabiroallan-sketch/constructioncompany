@@ -133,11 +133,14 @@
 
 .header__menu-toggle {
   display: none;
+  position: relative;
   background: none;
   border: none;
   cursor: pointer;
   padding: var(--space-2);
   color: var(--color-charcoal);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 .header--dark .header__menu-toggle {
@@ -203,6 +206,8 @@
     cursor: pointer;
     color: var(--color-white);
     padding: var(--space-2);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
   }
 
   .header__nav-close svg {
